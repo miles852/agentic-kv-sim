@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentic-kv"
+description = "Replay agentic request traces and compare a CPU radix LRU simulator with SGLang"
+readme = "README.md"
+license = {file = "LICENSE"}
+version = "0.1.0"
+requires-python = ">=3.10"
+
+[project.scripts]
+agentic-kv = "agentic_kv.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

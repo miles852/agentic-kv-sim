@@ -1,0 +1,9 @@
+{
+  "model_path": "Qwen/Qwen3-4B-Instruct-2507",
+  "revision": "REPLACE_WITH_DEPLOYED_REVISION",
+  "vocab_size": 151936,
+  "special_ids": [151643, 151644, 151645],
+  "context_length": 81920,
+  "timeout_s": 300,
+  "metrics_interval_s": 5
+}

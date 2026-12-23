@@ -1,0 +1,45 @@
+# Local workspace and credentials
+/.agents/
+/.aws/
+/.codex/
+.env
+.env.*
+*.pem
+*.key
+*.local.json
+.vscode/
+.idea/
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Private run manifests, model files and generated requests
+/results/
+/cases/
+/runs/
+/model/
+/models/
+*.safetensors
+*.log
+*.whl
+*.tar.gz
+*.zip
+
+# Publish only the documented Weka sample and normalized fixture
+/data/raw/*
+!/data/raw/agentx_weka/
+/data/raw/agentx_weka/*
+!/data/raw/agentx_weka/trace_0002.jsonl
+/data/processed/*
+!/data/processed/agentic.jsonl
